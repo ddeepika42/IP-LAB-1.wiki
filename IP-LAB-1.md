@@ -11,8 +11,8 @@ Displays the full TCP/IP configuration for all adapters. Adapters can represent 
 Renews DHCP configuration for all adapters (if an adapter is not specified) or for a specific adapter if the adapter parameter is included. This parameter is available only on computers with adapters that are configured to obtain an IP address automatically. To specify an adapter name, type the adapter name that appears when you use ipconfig without parameters.
 
 ![IPCONFIG RENEW](https://github.com/ddeepika42/IP-LAB-1/assets/59677495/de1e70cc-0ced-4dee-9f79-29be7d93c240)
-# IPCONFIG /FLUSHDNS
-Flush DNS command removes this stored cache and forces your device to retrieve the information from the DNS again. The Winsock reset restarts the communication required between your device and the network. 
+# IPCONFIG /RELEASE
+This parameter disables TCP/IP for adapters configured to obtain an IP address automatically. To specify an adapter name, type the adapter name that appears when you use ipconfig without parameters.
 
 ![IPCONFIG FLUSHDNS](https://github.com/ddeepika42/IP-LAB-1/assets/59677495/98028dee-ddaa-46a5-b430-466c2df9b1d0)
 # IPCONFIG /FLUSHDNS, /DISPLAYDNS, /REGISTERDNS
